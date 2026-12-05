@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wan": {
+      "command": "python",
+      "args": ["/absolute/path/to/wan-4-mcp/mcp_stdio.py"],
+      "env": {
+        "MUAPI_API_KEY": "${MUAPI_API_KEY}"
+      }
+    }
+  }
+}
